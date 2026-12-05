@@ -176,7 +176,7 @@ A full-stack application demonstrating authentication, CRUD workflows, real-time
 
 * **LinkedIn:** linkedin.com/in/rehmaandev
 * **GitHub:** github.com/rehmaan4584
-* **Portfolio:** rehman-portfolio.duckdns.org
+* **Portfolio:** rehman-portfolio-olive.vercel.app
 * **Email:** [rehmaan.dev@gmail.com](mailto:rehmaan.dev@gmail.com)
 
 ---
